@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0B1E3C, #3498db);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-inline: 15px;
+}
+h1 {
+    margin-bottom: 18px;
+}
+.card {
+  width: 400px;
+  padding: 25px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.1); 
+  backdrop-filter: blur(12px);           
+  -webkit-backdrop-filter: blur(12px);   
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center;
+}
+
+.input-wrapper {
+    background-color: #65b3e8a7;
+    overflow: hidden;
+    /* padding: 8px 14px; */
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.input-wrapper input {
+    /* display: block; */
+    padding: 8px 14px;
+    width: 90%;
+    background-color: transparent;
+    border: none;
+    background-color: #bcbcbca0;
+    color: white;
+}
+
+.input-wrapper input::placeholder {
+    color: rgb(241, 240, 240);
+}
+.input-wrapper input:focus {
+    outline: none;
+    color: white;
+}
+
+.input-wrapper span {
+    padding-inline: 10px;
+}
+
+.btn-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-wrapper input {
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-wrapper input:nth-child(1) {
+    background-color: #FF7A00;
+}
+
+.btn-wrapper input:nth-child(2) {
+    background-color: #3498db;
+}
+
+.btn-wrapper input:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+
